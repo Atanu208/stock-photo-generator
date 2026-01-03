@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    huggingface:
+      api-key: HF_TOKEN
+      image:
+        model: stabilityai/stable-diffusion-xl-base-1.0
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/stockphotos
